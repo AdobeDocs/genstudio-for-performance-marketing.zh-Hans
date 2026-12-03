@@ -36,7 +36,7 @@ ht-degree: 1%
 
 1. 打开要在其中使用模板的项目。
 1. 转到&#x200B;**[!UICONTROL 更多]** > **[!UICONTROL 设置]**。
-1. Select **[!UICONTROL 在**[!UICONTROL &#x200B;广告名称模板&#x200B;]**旁设置]**。
+1. Select **[!UICONTROL 在**&#x200B;[!UICONTROL &#x200B;广告名称模板&#x200B;]&#x200B;**旁设置]**。
 
    如果模板已存在，请打开&#x200B;**[!UICONTROL 广告名称模板]**，然后选择&#x200B;**[!UICONTROL 创建模板]**。
 
