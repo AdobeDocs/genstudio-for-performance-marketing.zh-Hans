@@ -2,9 +2,9 @@
 title: 生成广告名称
 description: 了解如何配置命名模板、生成一致的广告名称以及在将广告发送到支持的激活平台之前查看或自定义名称。
 role: User
-source-git-commit: 888a9509ed1c3705f67fbf541b38a49b7890ac7d
+source-git-commit: ebcabe360365478cdfcd52497049c2678c531810
 workflow-type: tm+mt
-source-wordcount: '1746'
+source-wordcount: '1872'
 ht-degree: 1%
 ---
 
@@ -36,11 +36,15 @@ ht-degree: 1%
 
 1. 打开要在其中使用模板的项目。
 1. 转到&#x200B;**[!UICONTROL 更多]** > **[!UICONTROL 设置]**。
-1. 选择&#x200B;**[!UICONTROL 广告名称模板]**&#x200B;旁边的&#x200B;**[!UICONTROL 设置]**。
+1. Select **[!UICONTROL 在**&#x200B;[!UICONTROL &#x200B;广告名称模板&#x200B;]&#x200B;**旁设置]**。
 
    如果模板已存在，请打开&#x200B;**[!UICONTROL 广告名称模板]**，然后选择&#x200B;**[!UICONTROL 创建模板]**。
 
-1. 在&#x200B;**[!UICONTROL 上载文件]**&#x200B;对话框中选择&#x200B;**[!UICONTROL 选择文件]**。
+   在“设置”中，**[!UICONTROL 设置]**&#x200B;显示在&#x200B;**[!UICONTROL 广告名称模板]**&#x200B;旁边：
+
+   在“设置”中包含“设置”按钮的![广告名称模板区域。](images/ad-naming-01-settings.png)
+
+1. 在&#x200B;**[!UICONTROL 上传文件]**&#x200B;对话框中，Select **[!UICONTROL Select文件]**。
 1. 选择您的Excel文件。
 
    或者，将文件拖到上传区域。 在出现&#x200B;**[!UICONTROL 分析您的电子表格……]**&#x200B;时，字段和值将映射到您的模板。 等待几分钟以完成分析。
@@ -48,6 +52,10 @@ ht-degree: 1%
 1. 查看字段、允许的值和&#x200B;**[!UICONTROL 广告名称预览]**。
 
    预览使用示例值，而不是特定广告的详细信息。
+
+   编辑器显示提取模板的预览、分隔符、排序字段、规则和平台选择器：
+
+   ![命名模板编辑器，带有广告名称预览、下划线分隔符、12个排序字段、模板规则、首选平台以及“保存”和“取消”控件。](images/ad-naming-04-template-editor.png)
 
 1. 选择&#x200B;**[!UICONTROL 保存]**。
 
@@ -81,7 +89,9 @@ ht-degree: 1%
 
    对于`creativeVersion`自由文本字段，输入以下示例规则： `Use the experience name as a starting value, with spaces removed.`
 
-1. 在字段对话框中选择&#x200B;**[!UICONTROL 保存]**。
+   ![编辑字段对话框，其中“类型”设置为“自由文本”，名称设置为“creativeVersion”，使用删除了空格的体验名称的示例规则，以及“保存”按钮。](images/ad-naming-06-free-text-field.png)
+
+1. 在字段对话框中，Select **[!UICONTROL 保存]**。
 
    对需要更改的任何其他字段重复该字段查看。
 
@@ -89,7 +99,7 @@ ht-degree: 1%
 
    例如，输入`Remove spaces from Product and Campaign values.`
 
-1. 选择页面顶部的&#x200B;**[!UICONTROL 保存]**。
+1. Select **[!UICONTROL 保存]**&#x200B;在页面顶部。
 
 预览反映更新的字段顺序和分隔符。 要检查保存的更改，请重新打开模板。
 
@@ -105,7 +115,7 @@ ht-degree: 1%
 1. 转到&#x200B;**[!UICONTROL 更多]** > **[!UICONTROL 设置]** > **[!UICONTROL 广告名称模板]**。
 1. 打开模板旁边的三个圆点菜单。
 1. 选择&#x200B;**[!UICONTROL 编辑]**。
-1. 在编辑器底部的&#x200B;**[!UICONTROL 首选平台]**&#x200B;下选择一个或多个平台。
+1. 在编辑器底部的&#x200B;**[!UICONTROL 首选平台]**&#x200B;下Select一个或多个平台。
 1. 选择&#x200B;**[!UICONTROL 保存]**。
 
 每个平台在每个项目中都有一个默认模板。 您可以将同一模板分配给多个平台。
@@ -133,11 +143,15 @@ ht-degree: 1%
 1. 将您的体验添加到激活中。
 1. 完成平台设置和所有必需的信息，包括副本、call-to-action (CTA)和网站URL。
 1. 检查体验是否具有您的命名惯例所需的元数据。
-1. 选择激活表上方的&#x200B;**[!UICONTROL 生成广告名称]**。
+1. Select **[!UICONTROL 在激活表上方生成广告名称]**。
 
    等待&#x200B;**[!UICONTROL 生成广告名称]**&#x200B;完成，然后再查看结果。
 
 1. 查看&#x200B;**[!UICONTROL 广告名称]**&#x200B;列。
+
+   该示例显示&#x200B;**[!UICONTROL 生成广告名称]**、标记为&#x200B;**[!UICONTROL 准备激活]**&#x200B;的行和&#x200B;**[!UICONTROL 发送到平台]**。 显示的广告名称被截断。
+
+   ![激活表，其中四个Meta图像广告标记为“准备激活”，并生成广告名称和“发送到平台”控件。](images/ad-naming-11-ready-to-activate.png)
 
 层代适用于具有已分配模板的平台上的所有广告，但具有[自定义名称的广告覆盖](#use-a-custom-ad-name)除外。 打开表时，不会自动生成名称。
 
@@ -153,8 +167,8 @@ ht-degree: 1%
 
 ![激活表带有缺少值警告，在“广告名称”列中突出显示市场占位符，需要注意状态。](images/ad-names-missing-values.png)
 
-1. 在激活表中选择广告的行。
-1. 选择&#x200B;**[!UICONTROL 编辑广告名称]**。
+1. 在激活表中Select广告行。
+1. Select **[!UICONTROL 编辑广告名称]**。
 1. 更新相关的下拉列表或文本字段。
 1. 选择&#x200B;**[!UICONTROL 保存]**。
 
@@ -166,8 +180,8 @@ ht-degree: 1%
 
 同一平台上的相同广告名称将被标记为潜在的重复项。
 
-1. 选择其中一个受影响的广告。
-1. 选择&#x200B;**[!UICONTROL 编辑广告名称]**。
+1. Select是受影响的广告之一。
+1. Select **[!UICONTROL 编辑广告名称]**。
 1. 更改名称，使两个名称不同。
 1. 选择&#x200B;**[!UICONTROL 保存]**。
 
@@ -177,8 +191,8 @@ ht-degree: 1%
 
 使用批量编辑可应用共享校正，同时保留广告之间的差异值。
 
-1. 使用行复选框选择广告。
-1. 从选择工具栏中选择&#x200B;**[!UICONTROL 编辑广告名称]**。
+1. 使用行复选框Select广告。
+1. Select **[!UICONTROL 从选择工具栏中编辑广告名称]**。
 1. 仅更改在选定广告中需要相同值的字段。
 
    **[!UICONTROL 混合值]**&#x200B;表示所选广告当前在字段中有不同的值。 不接触该字段以保留每个广告的值。
@@ -203,8 +217,8 @@ ht-degree: 1%
 
 使用覆盖将整个生成的名称替换为自定义名称，而不是编辑单个模板字段。
 
-1. 选择广告的行。
-1. 选择&#x200B;**[!UICONTROL 编辑广告名称]**。
+1. Select广告行。
+1. Select **[!UICONTROL 编辑广告名称]**。
 1. 打开&#x200B;**[!UICONTROL 覆盖广告名称]**。
 1. 输入自定义名称。
 1. 选择&#x200B;**[!UICONTROL 保存]**。
@@ -220,7 +234,7 @@ ht-degree: 1%
 1. 打开&#x200B;**[!UICONTROL 编辑广告名称]**。
 1. 关闭&#x200B;**[!UICONTROL 覆盖广告名称]**。
 1. 选择&#x200B;**[!UICONTROL 保存]**。
-1. 选择激活表上方的&#x200B;**[!UICONTROL 生成广告名称]**。
+1. Select **[!UICONTROL 在激活表上方生成广告名称]**。
 
 此操作还会重新生成表格中具有已分配模板且未覆盖自定义名称的广告的名称。
 
@@ -228,13 +242,13 @@ ht-degree: 1%
 
 编辑激活表时，如果使用的模板已更改或删除，则会显示警告。
 
-如果模板已更改，请在重新生成名称之前查看更新的模板。 选择&#x200B;**[!UICONTROL 生成广告名称]**&#x200B;以应用它。
+如果模板已更改，请在重新生成名称之前查看更新的模板。 Select **[!UICONTROL 生成广告名称]**&#x200B;以应用它。
 
 如果模板已被删除或者您需要替换模板，请执行以下步骤：
 
 1. 要求系统管理员将替换模板分配给同一项目中受影响的平台。
 1. 返回到激活表。
-1. 选择&#x200B;**[!UICONTROL 生成广告名称]**。
+1. Select **[!UICONTROL 生成广告名称]**。
 1. 查看更新的名称。
 
 启用覆盖的名称在再生期间保持不变。
